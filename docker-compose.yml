@@ -1,0 +1,13 @@
+services:
+  fraudguard:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - fraudguard_data:/app/backend/data
+    environment:
+      - FRAUDGUARD_HOST=0.0.0.0
+      - FRAUDGUARD_PORT=8000
+
+volumes:
+  fraudguard_data:

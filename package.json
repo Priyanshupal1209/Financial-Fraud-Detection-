@@ -1,0 +1,9 @@
+{
+  "name": "fraudguard-ai-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FraudGuard AI fintech dashboard (zero-build ES modules + vendored Chart.js)",
+  "dependencies": {
+    "chart.js": "4.4.7"
+  }
+}
